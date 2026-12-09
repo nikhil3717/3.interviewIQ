@@ -15,7 +15,7 @@ const PORT = process.env.PORT || 6000
 
 
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: "https://three-interviewiq-client-mf4i.onrender.com",
   credentials: true
 }))
 
