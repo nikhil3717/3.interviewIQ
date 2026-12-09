@@ -12,7 +12,7 @@ import Pricing from './pages/Pricing.jsx'
 import InterviewReport from './pages/InterviewReport.jsx'
 
 
-export const ServerUrl = "https://three-interviewiq-3b2p.onrender.com/"
+export const ServerUrl = "https://three-interviewiq-3b2p.onrender.com"
 
 const App = () => {
   const dispatch = useDispatch()
